@@ -92,7 +92,7 @@ export const DEFAULTS = {
   maxValueBytes: 4096,
 }
 
-export const OffexplorerConfigSchema = z.object({
+export const OffexplorerConfigSchema : z<any> = z.object({
   clusters: z.string().default(DEFAULTS.clusters).volatile().description(
     'Kafka 集群列表（JSON 数组，由「设置 → 插件 → Offset Explorer」表单维护）。示例：[{"id":"prod",' +
     '"bootstrapServers":["broker1:9092"],"security":"SASL_PLAINTEXT","sasl":"GSSAPI",' +
